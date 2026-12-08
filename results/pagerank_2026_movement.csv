@@ -1,0 +1,139 @@
+team,points_keep_rank_wk13,wins_rank_wk13,points_keep_rank_wk14,wins_rank_wk14,pk_move,win_move
+Georgia,1,5,1,2,0,3
+Miami,2,20,2,7,0,13
+Notre Dame,3,9,4,12,-1,-3
+Wake Forest,4,40,3,15,1,25
+Utah,5,7,5,5,0,2
+Alabama,6,27,6,25,0,2
+Ohio State,7,11,8,11,-1,0
+LSU,8,24,9,20,-1,4
+Texas Tech,9,25,7,27,2,-2
+Tennessee,10,10,10,10,0,0
+Iowa,11,22,11,21,0,1
+Texas,12,6,12,3,0,3
+Louisville,13,53,14,55,-1,-2
+Oklahoma State,14,31,15,32,-1,-1
+Arizona,15,44,16,60,-1,-16
+Ole Miss,16,19,18,16,-2,3
+Oregon,17,12,19,14,-2,-2
+BYU,18,4,20,8,-2,-4
+Indiana,19,17,13,13,6,4
+Boise State,20,48,17,42,3,6
+James Madison,21,36,21,47,0,-11
+Houston,22,30,22,30,0,0
+USC,23,13,24,17,-1,-4
+Northwestern,24,50,25,50,-1,0
+Florida,25,2,26,4,-1,-2
+Nebraska,26,37,27,38,-1,-1
+Missouri,27,28,29,28,-2,0
+Oregon State,28,94,31,94,-3,0
+New Mexico,29,43,23,37,6,6
+Auburn,30,1,33,1,-3,0
+Liberty,31,89,30,88,1,1
+Texas State,32,76,34,80,-2,-4
+North Carolina,33,66,35,68,-2,-2
+Washington,34,21,36,18,-2,3
+Memphis,35,59,37,61,-2,-2
+West Virginia,36,73,40,89,-4,-16
+Baylor,37,38,41,45,-4,-7
+North Texas,38,51,32,49,6,2
+Louisiana Tech,39,58,39,63,0,-5
+Kansas,40,102,43,106,-3,-4
+Duke,41,60,44,62,-3,-2
+Wisconsin,42,29,47,29,-5,0
+UConn,43,56,46,65,-3,-9
+Penn State,44,32,48,31,-4,1
+UCLA,45,26,38,24,7,2
+Georgia Southern,46,64,28,54,18,10
+Toledo,47,63,42,44,5,19
+Florida Atlantic,48,46,53,43,-5,3
+Tulsa,49,52,51,56,-2,-4
+Iowa State,50,45,50,59,0,-14
+Kentucky,51,14,52,19,-1,-5
+UCF,52,18,54,23,-2,-5
+Louisiana,53,86,55,86,-2,0
+North Dakota State,54,57,45,51,9,6
+South Carolina,55,8,56,9,-1,-1
+Illinois,56,35,57,36,-1,-1
+SMU,57,84,58,83,-1,1
+Florida State,58,93,59,93,-1,0
+UTSA,59,41,49,39,10,2
+Air Force,60,61,60,64,0,-3
+Cincinnati,61,15,63,33,-2,-18
+Virginia,62,82,61,79,1,3
+Georgia State,63,108,62,109,1,-1
+Oklahoma,64,3,66,6,-2,-3
+Purdue,65,74,67,74,-2,0
+Army,66,71,71,70,-5,1
+Pittsburgh,67,49,70,53,-3,-4
+Arizona State,68,68,69,71,-1,-3
+Syracuse,69,79,68,76,1,3
+Colorado State,70,104,73,105,-3,-1
+Western Michigan,71,78,72,82,-1,-4
+Virginia Tech,72,72,74,72,-2,0
+TCU,73,95,75,97,-2,-2
+Maryland,74,65,77,67,-3,-2
+Miami (OH),75,67,76,66,-1,1
+Jacksonville State,76,77,64,48,12,29
+Buffalo,77,47,65,40,12,7
+South Florida,78,88,78,87,0,1
+Ohio,79,92,79,85,0,7
+South Alabama,80,80,80,75,0,5
+Colorado,81,39,82,46,-1,-7
+Mississippi State,82,33,81,34,1,-1
+NC State,83,81,83,78,0,3
+Navy,84,91,85,91,-1,0
+Kansas State,85,119,84,119,1,0
+Minnesota,86,23,86,22,0,1
+Clemson,87,34,87,35,0,-1
+UNLV,88,42,88,41,0,1
+Arkansas,89,54,89,57,0,-3
+Fresno State,90,117,91,118,-1,-1
+Vanderbilt,91,96,90,95,1,1
+Temple,92,98,92,96,0,2
+Texas A&M,93,105,94,104,-1,1
+Massachusetts,94,112,93,113,1,-1
+Southern Miss,95,106,95,108,0,-2
+Georgia Tech,96,85,96,84,0,1
+Stanford,97,83,97,81,0,2
+San José State,98,123,98,123,0,0
+Delaware,99,116,99,116,0,0
+Wyoming,100,69,100,69,0,0
+Kennesaw State,101,111,101,112,0,-1
+App State,102,70,103,73,-1,-3
+Middle Tennessee,103,115,104,114,-1,1
+Central Michigan,104,107,105,107,-1,0
+East Carolina,105,90,106,90,-1,0
+Rutgers,106,99,107,98,-1,1
+San Diego State,107,62,102,58,5,4
+Coastal Carolina,108,118,108,117,0,1
+Utah State,109,109,109,111,0,-2
+Nevada,110,128,110,127,0,1
+Washington State,111,121,111,122,0,-1
+Arkansas State,112,113,112,115,0,-2
+UAB,113,110,113,110,0,0
+Michigan State,114,55,114,52,0,3
+Missouri State,115,126,115,126,0,0
+California,116,101,116,100,0,1
+Marshall,117,103,117,101,0,2
+Ball State,118,125,118,125,0,0
+Western Kentucky,119,114,119,102,0,12
+Boston College,120,100,120,99,0,1
+Troy,121,87,121,92,0,-5
+Tulane,122,75,122,77,0,-2
+Florida International,123,97,123,103,0,-6
+Michigan,124,16,124,26,0,-10
+Rice,125,131,125,131,0,0
+Eastern Michigan,126,124,126,124,0,0
+Akron,127,130,127,129,0,1
+Northern Illinois,128,138,128,138,0,0
+New Mexico State,129,133,130,132,-1,1
+Bowling Green,130,122,129,120,1,2
+UL Monroe,131,129,131,130,0,-1
+Charlotte,132,137,132,137,0,0
+Hawai'i,133,134,133,134,0,0
+Old Dominion,134,120,134,121,0,-1
+Sacramento State,135,127,135,128,0,-1
+Sam Houston,136,136,136,136,0,0
+Kent State,137,132,137,133,0,-1
+UTEP,138,135,138,135,0,0

@@ -1,0 +1,139 @@
+team,points_keep_rank,points_keep_score,wins_rank,wins_score,record
+Georgia,1,100.0,2,91.8,12-1
+Miami,2,84.0,7,62.7,11-2
+Wake Forest,3,79.7,15,46.6,12-1
+Notre Dame,4,78.4,12,48.4,11-1
+Utah,5,75.0,5,70.4,13-0
+Alabama,6,69.3,25,34.9,9-3
+Texas Tech,7,68.5,27,32.5,11-2
+Ohio State,8,65.5,11,51.8,8-4
+LSU,9,63.4,20,38.8,7-5
+Tennessee,10,62.9,10,56.0,10-2
+Iowa,11,62.4,21,37.8,10-2
+Texas,12,62.2,3,74.9,10-3
+Indiana,13,61.3,13,48.0,11-2
+Louisville,14,60.1,55,16.0,8-4
+Oklahoma State,15,59.3,32,25.3,8-4
+Arizona,16,59.0,60,15.4,9-3
+Boise State,17,58.2,42,19.1,11-2
+Ole Miss,18,58.1,16,43.8,8-4
+Oregon,19,57.9,14,47.8,8-4
+BYU,20,57.5,8,62.5,10-2
+James Madison,21,54.3,47,17.5,9-3
+Houston,22,53.7,30,27.6,9-3
+New Mexico,23,52.9,37,22.2,11-2
+USC,24,52.5,17,43.6,9-3
+Northwestern,25,51.7,50,16.9,7-5
+Florida,26,51.3,4,70.6,8-4
+Nebraska,27,51.1,38,22.1,7-5
+Georgia Southern,28,50.6,54,16.5,9-4
+Missouri,29,50.5,28,32.1,7-5
+Liberty,30,50.1,88,10.5,11-2
+Oregon State,31,50.0,94,9.3,7-5
+North Texas,32,49.8,49,17.1,8-5
+Auburn,33,49.1,1,100.0,8-4
+Texas State,34,48.7,80,11.6,7-5
+North Carolina,35,47.8,68,14.0,6-6
+Washington,36,47.6,18,42.7,8-4
+Memphis,37,47.6,61,15.3,8-4
+UCLA,38,47.5,24,35.0,10-3
+Louisiana Tech,39,47.3,63,15.3,9-4
+West Virginia,40,47.1,89,10.4,5-7
+Baylor,41,47.0,45,18.7,6-6
+Toledo,42,46.6,44,18.9,11-2
+Kansas,43,46.6,106,8.2,4-8
+Duke,44,46.4,62,15.3,7-5
+North Dakota State,45,46.1,51,16.9,10-3
+UConn,46,46.1,65,14.6,7-5
+Wisconsin,47,46.0,29,30.4,8-4
+Penn State,48,45.3,31,25.7,7-5
+UTSA,49,44.6,39,21.7,11-2
+Iowa State,50,44.6,59,15.4,6-6
+Tulsa,51,44.5,56,15.9,7-5
+Kentucky,52,44.5,19,40.2,8-4
+Florida Atlantic,53,44.5,43,19.1,8-4
+UCF,54,43.7,23,35.7,6-6
+Louisiana,55,43.3,86,11.3,9-3
+South Carolina,56,43.0,9,57.3,6-6
+Illinois,57,42.1,36,22.3,6-6
+SMU,58,42.1,83,11.6,7-5
+Florida State,59,41.7,93,9.8,5-7
+Air Force,60,40.9,64,15.0,9-3
+Virginia,61,40.8,79,11.7,7-5
+Georgia State,62,40.7,109,8.0,5-7
+Cincinnati,63,40.7,33,24.9,6-6
+Jacksonville State,64,40.2,48,17.3,10-3
+Buffalo,65,39.3,40,19.6,9-4
+Oklahoma,66,39.2,6,66.5,8-4
+Purdue,67,39.2,74,12.5,3-9
+Syracuse,68,39.0,76,11.9,5-7
+Arizona State,69,39.0,71,13.2,6-6
+Pittsburgh,70,38.9,53,16.5,6-6
+Army,71,38.8,70,13.7,6-5
+Western Michigan,72,38.4,82,11.6,8-4
+Colorado State,73,38.3,105,8.3,3-9
+Virginia Tech,74,38.2,72,13.1,6-6
+TCU,75,37.9,97,9.1,5-7
+Miami (OH),76,37.8,66,14.3,8-4
+Maryland,77,37.8,67,14.2,4-8
+South Florida,78,36.8,87,11.1,7-5
+Ohio,79,36.3,85,11.4,8-4
+South Alabama,80,36.0,75,12.0,7-5
+Mississippi State,81,35.9,34,23.2,5-7
+Colorado,82,35.9,46,18.7,5-7
+NC State,83,34.9,78,11.7,5-7
+Kansas State,84,34.6,119,6.2,4-8
+Navy,85,34.4,91,10.2,5-6
+Minnesota,86,33.2,22,37.2,6-6
+Clemson,87,33.2,35,22.9,8-4
+UNLV,88,32.9,41,19.3,8-4
+Arkansas,89,32.5,57,15.8,4-8
+Vanderbilt,90,32.5,95,9.2,4-8
+Fresno State,91,32.4,118,6.4,6-6
+Temple,92,32.3,96,9.2,3-9
+Massachusetts,93,32.2,113,7.2,6-6
+Texas A&M,94,32.1,104,8.3,4-8
+Southern Miss,95,31.8,108,8.1,4-8
+Georgia Tech,96,31.7,84,11.5,3-9
+Stanford,97,31.6,81,11.6,7-5
+San José State,98,30.8,123,5.4,5-8
+Delaware,99,30.2,116,6.6,6-6
+Wyoming,100,30.0,69,13.7,7-5
+Kennesaw State,101,29.5,112,7.4,6-6
+San Diego State,102,29.5,58,15.6,6-7
+App State,103,29.2,73,12.6,7-5
+Middle Tennessee,104,29.0,114,7.1,7-5
+Central Michigan,105,28.8,107,8.2,6-6
+East Carolina,106,28.7,90,10.2,7-5
+Rutgers,107,28.6,98,9.0,3-9
+Coastal Carolina,108,28.0,117,6.4,4-8
+Utah State,109,27.9,111,7.5,5-7
+Nevada,110,27.7,127,4.4,5-7
+Washington State,111,27.6,122,5.8,3-9
+Arkansas State,112,27.1,115,7.1,5-7
+UAB,113,26.4,110,7.7,6-6
+Michigan State,114,26.3,52,16.5,4-8
+Missouri State,115,26.2,126,4.8,4-8
+California,116,26.1,100,8.7,4-8
+Marshall,117,26.0,101,8.7,7-5
+Ball State,118,25.9,125,5.0,3-9
+Western Kentucky,119,25.5,102,8.4,4-8
+Boston College,120,25.0,99,8.8,5-7
+Troy,121,24.9,92,10.1,4-8
+Tulane,122,24.4,77,11.8,6-6
+Florida International,123,24.2,103,8.4,5-7
+Michigan,124,23.8,26,34.2,6-6
+Rice,125,23.7,131,4.0,2-10
+Eastern Michigan,126,23.6,124,5.2,5-7
+Akron,127,22.9,129,4.1,2-10
+Northern Illinois,128,22.8,138,2.4,1-11
+Bowling Green,129,22.5,120,6.0,3-9
+New Mexico State,130,22.4,132,3.9,3-9
+UL Monroe,131,20.9,130,4.1,2-10
+Charlotte,132,20.7,137,3.0,1-11
+Hawai'i,133,20.4,134,3.3,4-8
+Old Dominion,134,19.8,121,5.9,3-9
+Sacramento State,135,18.4,128,4.4,2-10
+Sam Houston,136,17.8,136,3.1,1-11
+Kent State,137,14.9,133,3.9,3-9
+UTEP,138,14.5,135,3.1,1-11
